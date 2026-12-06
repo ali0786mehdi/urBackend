@@ -229,7 +229,7 @@ const { accessToken, user } = await client.auth.login({
 const me = await client.auth.me();
 ```
 
-All auth methods require your `pk_live` key. See the [full auth docs](docs/introduction.md#authentication) for more.
+All auth methods require your `pk_live` key. See the [full auth docs](mintlify/docs/guides/authentication.mdx) for more.
 
 ---
 
